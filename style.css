@@ -1,0 +1,209 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.Navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(255, 208, 0);
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0 ,0 ,0.5);
+    position: relative;
+}
+.logo{
+     font-weight: bold;
+     font-size: 1.5rem;
+     color: #333;
+     
+     }
+  .nav-links{
+    display: flex;
+    gap: 1.5rem;
+}
+.nav-links a{
+    text-decoration: none;
+    color: green;
+    font-size: 0.95rem;
+}
+.nav-links a:hover{
+    color: white;
+}
+/*  Hover button */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+/* Responsiveness for mobiles */
+@media (max-width: 768px) { 
+    .menu-toggle {
+         display: flex;
+     }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: red;
+        flex-direction: column;
+        padding: 1rem 2rem;
+        box-shadow:  4px 6px rgba(0, 0, 0, 0.05);
+        gap: 1.5rem;
+        align-items: center;
+    }
+    .nav-links.active {
+       display: flex;
+    }
+}
+body {
+    background-image: none;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 72%;
+    background-position: center;
+    color: #333;
+    font-family: Arial,sans-serif;
+    line-height: 1.6;
+}
+.simple-section {
+    background-color: #f4f4f4;
+    text-align: center;
+    padding: 50px 20px;
+}
+.container{
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.simple-section h2{
+    color: black;
+    font-size: 2.7rem;
+}
+.simple-section p{
+    color: black;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.button{
+    display: inline-block;
+    background-color: #333;
+    font-size: 1rem;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.button:hover{
+    background-color: green;
+}
+
+.simple-section1 {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border: 1px solid #ccc;
+    margin: 20px;
+}
+.services{
+    grid-template-columns: repeat(auto-fit, minmax (250px, 1fr));
+    display: grid;
+    padding: 20px;
+    gap: 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background-color: gold;
+}
+.services > div {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    border: 1px solid #ccc;
+    background-color: gold;
+}
+.services > h3,
+.services > p {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+.form-selection {
+    background-color: beige;
+    padding: 50px 20px;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.form-selection form,
+.form-image {
+    /* Take 50% width minus gap on wide screens, stack at 100% below 300px */
+    max-width: 400px;
+    margin:  0 auto;
+    flex: 1 1 300px;
+}
+.form-section input,
+.form-section textarea,
+.form-section button {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+/* 3. Footer section (wraps cleanly on smaller screens) */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20ox;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+/* Responsive to mobile */
+@media (max-width: 768px) {
+    .menu-top {
+        display: flex;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: red;
+        flex-direction: column;
+        padding: 1rem 2rem;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+        gap: 1rem;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+
+.simple-section1 {
+    display: block;
+    text-align: center;
+    margin: 20px;
+    padding: 40px 20px;
+}
+
+.img-section {
+    /* add styles here */
+}
